@@ -2,6 +2,8 @@
 
 This repository contains my solution to the **Solana Summer School** challenge: implementing a secure **Per-Transaction Withdrawal Limit** for a lamports vault using the Anchor framework.
 
+Assignment: https://github.com/ASCorreia/solana-summer-vault
+
 ## 🎯 The Challenge
 The goal was to modify an existing Solana vault program to allow users to set a maximum withdrawal limit when initializing their vault, and to enforce that limit on every subsequent withdrawal transaction to prevent mass draining of funds.
 
